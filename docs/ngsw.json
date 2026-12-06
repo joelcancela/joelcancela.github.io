@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796549612282,
+  "timestamp": 1796662655547,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -333,7 +333,7 @@
     "/assets/portfolio/Yu-Gi-Oh_Sky.js/tmb/1.png": "96fa532738243445e9967532fb1602bad3b27378",
     "/assets/portfolio/portfolio.json": "34a91079dd5b255b33892bcf2e7728d20898f9d3",
     "/favicon.ico": "07413918a64a8c55f6c65b7d54cd24cffec7903b",
-    "/index.html": "cd4572390464e22be848539eea3cc8596f4ae9ff",
+    "/index.html": "489c667ee14f9dd61d8e97796edd186e61d4a651",
     "/main.js": "2f71e4463d78e58e9d80428952cc45df4979cd37",
     "/manifest.webmanifest": "d798a3b2d00a19017c7ea97721e009aabc6c518e",
     "/polyfills.js": "38c9b370c0e9f9f932fe77ca39c98f09dc174b4d",
