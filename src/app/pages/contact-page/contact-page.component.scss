@@ -1,6 +1,5 @@
 h4 {
   margin: 1.5rem 0 0.75rem;
-  font-size: 16px;
   color: var(--sf-yellow);
 }
 
@@ -14,7 +13,6 @@ h4 {
 
 .row > .col-md-6:first-child {
   color: var(--sf-muted);
-  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -27,13 +25,11 @@ p {
 .alert {
   background: rgba(255, 255, 255, 0.03); // même fond que .jumboItem
   color: var(--sf-fg-secondary);
-  font-size: 0.9rem;
   line-height: 1.7;
 }
 
 .alert strong {
   color: var(--sf-yellow);
-  font-family: var(--sf-font-display);
   font-size-adjust: var(--sf-fsa-display);
   letter-spacing: calc(0.08em + var(--sf-ls-display));
   text-transform: uppercase;
