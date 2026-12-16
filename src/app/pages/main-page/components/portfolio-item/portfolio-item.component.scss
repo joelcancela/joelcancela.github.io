@@ -36,7 +36,7 @@
   color: #fff;
   text-align: center;
   background: rgba(0, 0, 15, 0.8);
-  border-top: 1px solid var(--sf-yellow);
+  border-top: 1px solid var(--nmc-yellow);
   align-self: flex-end;
   width: 100%;
   position: relative;
@@ -48,9 +48,9 @@
   display: block;
   word-break: break-word;
   padding: 0.6rem 0.5rem;
-  font-family: var(--sf-font);
+  font-family: var(--nmc-font);
   font-size: 16px;
-  font-weight: var(--sf-w-bold);
+  font-weight: var(--nmc-w-bold);
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -63,7 +63,7 @@
   opacity: 0;
   transform: scale(0.96);
   transition: opacity 0.4s ease, transform 0.4s ease;
-  font-weight: var(--sf-w-regular);
+  font-weight: var(--nmc-w-regular);
   position: absolute;
   width: 100%;
   height: 100%;
@@ -74,7 +74,7 @@
 }
 
 .portfolio-item-animation .portfolio-item-animation-text {
-  border: 1px solid var(--sf-turquoise);
+  border: 1px solid var(--nmc-turquoise);
   width: 84%;
   height: 64%;
   display: flex;
@@ -98,7 +98,7 @@
 
 .portfolio-item:hover .portfolio-item-animation-text {
   transform: translateY(0);
-  border-color: var(--sf-yellow);
+  border-color: var(--nmc-yellow);
   background-color: rgba(0, 240, 255, 0.12);
 }
 

@@ -1,5 +1,5 @@
 /* You can add global styles to this file, and also import other style files */
-$sky: var(--sf-turquoise);
+$sky: var(--nmc-turquoise);
 $navbar-offset: 4rem;
 
 main {
@@ -30,11 +30,11 @@ html {
 }
 
 a {
-  color: var(--sf-turquoise);
+  color: var(--nmc-turquoise);
 }
 
 a:hover {
-  color: var(--sf-yellow);
+  color: var(--nmc-yellow);
 }
 
 .sky, p.sky::first-letter, .sky-fl::first-letter {
@@ -49,7 +49,7 @@ a:hover {
   display: inline-block;
   padding-bottom: 0.3rem;
   line-height: 1.2;
-  border-bottom: 2px solid var(--sf-yellow);
+  border-bottom: 2px solid var(--nmc-yellow);
 }
 
 // Bootstrap carousel
