@@ -11,15 +11,8 @@ h4 {
   margin-top: 0;
 }
 
-.row > .col-md-6:first-child {
-  color: var(--nmc-muted);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 p {
   color: var(--nmc-fg-secondary);
-  line-height: 1.7;
 }
 
 .alert {
@@ -30,8 +23,6 @@ p {
 
 .alert strong {
   color: var(--nmc-yellow);
-  letter-spacing: 0.033em;
-  text-transform: uppercase;
 }
 
 .alert ul {
