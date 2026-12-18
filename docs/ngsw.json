@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797622975761,
+  "timestamp": 1797624778979,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -194,7 +194,7 @@
     "/assets/flags/fr.svg": "a3e2de0a111fd0eab91a8129e8bc82d8ba8b77e7",
     "/assets/flags/gb.svg": "be6f974c16382d4c41df0e8724dd1531fc568dd0",
     "/assets/i18n/en.json": "01a63ea2401eee447504fc1659af0a3079567124",
-    "/assets/i18n/fr.json": "18d97b37962493ac91ce92ebc07fce51cb5ec944",
+    "/assets/i18n/fr.json": "77f3a987717f3cc9791018c100266818a56d0514",
     "/assets/icons/icon-128x128.png": "df74e919a193e877cb8e665dac2f0dfc0244a61e",
     "/assets/icons/icon-144x144.png": "32952772d163b0aebd661c4554d797cb96feaf21",
     "/assets/icons/icon-152x152.png": "a2efdac908e3c32be8fe69be60a7556d8b56a876",
@@ -333,8 +333,8 @@
     "/assets/portfolio/Yu-Gi-Oh_Sky.js/tmb/1.png": "96fa532738243445e9967532fb1602bad3b27378",
     "/assets/portfolio/portfolio.json": "34a91079dd5b255b33892bcf2e7728d20898f9d3",
     "/favicon.ico": "07413918a64a8c55f6c65b7d54cd24cffec7903b",
-    "/index.html": "266da9b1adf4ac963d2dc3b8f625bf92b10a33c7",
-    "/main.js": "9c9137faf34a5f944075b81854efcb3a1325515a",
+    "/index.html": "de033403787c6930cb82fb1cc92d97acad1134ef",
+    "/main.js": "9c5112c67faee17d31c01e74da2f2804b990ed62",
     "/manifest.webmanifest": "d798a3b2d00a19017c7ea97721e009aabc6c518e",
     "/polyfills.js": "38c9b370c0e9f9f932fe77ca39c98f09dc174b4d",
     "/styles.css": "7613218f3a14408dd7d344b5ee4e5ff9ff76e0cc"
