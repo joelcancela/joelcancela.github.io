@@ -30,8 +30,7 @@ p {
 
 .alert strong {
   color: var(--nmc-yellow);
-  font-size-adjust: var(--nmc-fsa-display);
-  letter-spacing: calc(0.08em + var(--nmc-ls-display));
+  letter-spacing: 0.033em;
   text-transform: uppercase;
 }
 
