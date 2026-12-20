@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797782863492,
+  "timestamp": 1797796533135,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -193,8 +193,8 @@
   "hashTable": {
     "/assets/flags/fr.svg": "a3e2de0a111fd0eab91a8129e8bc82d8ba8b77e7",
     "/assets/flags/gb.svg": "be6f974c16382d4c41df0e8724dd1531fc568dd0",
-    "/assets/i18n/en.json": "01a63ea2401eee447504fc1659af0a3079567124",
-    "/assets/i18n/fr.json": "77f3a987717f3cc9791018c100266818a56d0514",
+    "/assets/i18n/en.json": "181af4b6fd058f6f884094fe5201d0a0e8d788b2",
+    "/assets/i18n/fr.json": "51534fd6e66b1f6bd41f9707866dc71331aaa920",
     "/assets/icons/icon-128x128.png": "df74e919a193e877cb8e665dac2f0dfc0244a61e",
     "/assets/icons/icon-144x144.png": "32952772d163b0aebd661c4554d797cb96feaf21",
     "/assets/icons/icon-152x152.png": "a2efdac908e3c32be8fe69be60a7556d8b56a876",
@@ -331,10 +331,10 @@
     "/assets/portfolio/VSCodeCFGExtension/tmb/1.png": "21e444f7e2a7575dc4988e3ba8b06a8f718b0477",
     "/assets/portfolio/Yu-Gi-Oh_Sky.js/img/1.png": "890d1ecee451607809790cf58810c43a02e53c45",
     "/assets/portfolio/Yu-Gi-Oh_Sky.js/tmb/1.png": "96fa532738243445e9967532fb1602bad3b27378",
-    "/assets/portfolio/portfolio.json": "34a91079dd5b255b33892bcf2e7728d20898f9d3",
+    "/assets/portfolio/portfolio.json": "88ad62fc659850c2d53084f913ee8048fcadcc96",
     "/favicon.ico": "07413918a64a8c55f6c65b7d54cd24cffec7903b",
     "/index.html": "c61f3740b52b5330ccc085b4ff9d57b2797a6de8",
-    "/main.js": "c8163c8ddfd60f52138e2f594659cc02cfc6f4bb",
+    "/main.js": "5b04341a394e42e0bd16e12c7be1152f121492f5",
     "/manifest.webmanifest": "d798a3b2d00a19017c7ea97721e009aabc6c518e",
     "/polyfills.js": "38c9b370c0e9f9f932fe77ca39c98f09dc174b4d",
     "/styles.css": "7613218f3a14408dd7d344b5ee4e5ff9ff76e0cc"

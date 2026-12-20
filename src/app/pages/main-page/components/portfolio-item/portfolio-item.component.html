@@ -1,5 +1,7 @@
-<button (click)="open(content)" [attr.aria-label]="project.name" class="portfolio-item nmc-panel card-hover" type="button">
-  <img [alt]="project.name" [src]="imagePath">
+<button (click)="open(content)"
+        [attr.aria-label]="(AppComponent.language === LanguageEnum.en ? project.name_en : project.name)"
+        class="portfolio-item nmc-panel card-hover" type="button">
+  <img [alt]="(AppComponent.language === LanguageEnum.en ? project.name_en : project.name)" [src]="imagePath">
   <div class="portfolio-item-inner">
     <div class="portfolio-item-animation">
       <div class="portfolio-item-animation-text">
@@ -7,13 +9,13 @@
       </div>
     </div>
     <div class="portfolio-item-title">
-      <span class="portfolio-item-name nmc-label text-white">{{project.name}}</span>
+      <span class="portfolio-item-name nmc-label text-white">{{AppComponent.language === LanguageEnum.en ? project.name_en : project.name}}</span>
     </div>
   </div>
 </button>
 <ng-template #content let-modal>
   <div class="modal-header">
-    <h4 class="modal-title" id="modal-basic-title">{{project.name}}</h4>
+    <h4 class="modal-title" id="modal-basic-title">{{AppComponent.language === LanguageEnum.en ? project.name_en : project.name}}</h4>
     <button (click)="modal.dismiss()" aria-label="Close" class="btn-close" type="button"></button>
   </div>
     <div [innerHTML]="(AppComponent.language === LanguageEnum.en ? project.html_en : project.html) | translate | trustHtml"

@@ -50,6 +50,27 @@
     "protectedDomains": "Espaces protégés",
     "protectedDomainsText": "Les mentions ci-dessus couvrent l'ensemble du site <a href=\"https://joelcancela.ddns.net\">joelcancela.ddns.net</a>.",
     "legalExtracts": "Extraits légaux",
-    "copyrightTitle": "Droit d'auteur en France (Copyright©) :"
+    "copyrightTitle": "Droit d'auteur en France (Copyright©) :",
+    "article111Title": "Article L. 111-1 du Code de la propriété intellectuelle :",
+    "article111Text": "L'auteur d'une oeuvre de l'esprit jouit sur cette oeuvre, du seul fait de sa création, d'un droit de propriété incorporelle exclusif et opposable à tous. Ce droit comporte des attributs d'ordre intellectuel et moral, ainsi que des attributs d'ordre patrimonial [...].",
+    "article112Title": "Article L. 112-2 du Code de la propriété intellectuelle :",
+    "article112Intro": "Sont considérés notamment comme oeuvres de l'esprit au sens du présent code :",
+    "article112Item1": "Les livres, brochures et autres écrits littéraires, artistiques et scientifiques ;",
+    "article112Item2": "Les conférences, allocutions, sermons, plaidoiries et autres oeuvres de même nature ;",
+    "article112Item3": "Les oeuvres dramatiques ou dramatico-musicales ;",
+    "article112Item4": "Les oeuvres chorégraphiques, les numéros et tours de cirque, les pantomimes,<br>dont la mise en oeuvre est fixée par écrit ou autrement ;",
+    "article112Item5": "Les compositions musicales avec ou sans paroles ;",
+    "article112Item6": "Les oeuvres cinématographiques et autres oeuvres consistant dans des séquences animées d'images, sonorisées ou non, dénommées ensemble oeuvres audiovisuelles ;",
+    "article112Item7": "Les oeuvres de dessin, de peinture, d'architecture, de sculpture, de gravure, de lithographie ;",
+    "article112Item8": "Les oeuvres graphiques et typographiques ;",
+    "article112Item9": "Les oeuvres photographiques et celles réalisées à l'aide de techniques analogues à la photographie ;",
+    "article112Item10": "Les oeuvres des arts appliqués ;",
+    "article112Item11": "Les illustrations, les cartes géographiques ;",
+    "article112Item12": "Les plans, croquis et ouvrages plastiques relatifs à la géographie, à la topographie, à l'architecture et aux sciences ;",
+    "article112Item13": "Les logiciels, y compris le matériel de conception préparatoire ;",
+    "article112Item14": "Les créations des industries saisonnières de l'habillement et de la parure. Sont réputées industries saisonnières de l'habillement et de la parure les industries qui, en raison des exigences de la mode, renouvellent fréquemment la forme de leurs produits, et notamment la couture, la fourrure, la lingerie, la broderie, la mode, la chaussure, la ganterie, la maroquinerie, la fabrique de tissus de haute nouveauté ou spéciaux à la haute couture, les productions des paruriers et des bottiers et les fabriques de tissus d'ameublement.",
+    "article123Title": "Article L. 123-1 du Code de la propriété intellectuelle :",
+    "article123Text1": "L'auteur jouit, sa vie durant du droit exclusif d'exploiter son oeuvre sous quelque forme que ce soit et d'en tirer un profit pécuniaire.",
+    "article123Text2": "Au décès de l'auteur, ce droit persiste au bénéfice de ses ayants-droits pendant l'année civile en cours et les soixante-dix années qui suivent."
   }
 }
