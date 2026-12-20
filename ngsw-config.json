@@ -5,7 +5,7 @@
   [
     {
       "name": "To be ignored",
-      "urls": ["/GoDex", "/PokeTCGSky", "/Yu-Gi-Oh_Sky.js"],
+      "urls": ["/GoDex", "/PokeTCGSky", "/Yu-Gi-Oh_Sky.js", "/CyberpunkTCGSky"],
       "cacheConfig": {
         "maxSize": 0,
         "maxAge": "0u",
